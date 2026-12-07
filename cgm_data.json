@@ -1,11 +1,6 @@
 {
   "series": [
     {
-      "t": "2026-12-06T21:28:45.063000+01:00",
-      "value": 108,
-      "trend": "falling slightly"
-    },
-    {
       "t": "2026-12-06T21:33:44.906000+01:00",
       "value": 103,
       "trend": "falling slightly"
@@ -1498,6 +1493,11 @@
     {
       "t": "2026-12-07T22:23:44.844000+01:00",
       "value": 127,
+      "trend": "rising slightly"
+    },
+    {
+      "t": "2026-12-07T22:28:44.826000+01:00",
+      "value": 139,
       "trend": "rising slightly"
     }
   ]
