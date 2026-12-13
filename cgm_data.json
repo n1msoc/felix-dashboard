@@ -6,11 +6,6 @@
       "trend": "falling slightly"
     },
     {
-      "t": "2026-12-12T17:30:50.171000+01:00",
-      "value": 109,
-      "trend": "falling slightly"
-    },
-    {
       "t": "2026-12-12T17:40:50.910000+01:00",
       "value": 93,
       "trend": "falling slightly"
@@ -1498,6 +1493,11 @@
     {
       "t": "2026-12-13T18:25:50.391000+01:00",
       "value": 138,
+      "trend": "steady"
+    },
+    {
+      "t": "2026-12-13T18:30:49.652000+01:00",
+      "value": 133,
       "trend": "steady"
     }
   ]
